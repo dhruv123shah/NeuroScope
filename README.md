@@ -23,7 +23,7 @@
 ---
 ### 🚀 Live Demo
 
-👉 **[Open NeuroScope Live](https://neuroscope-v2.streamlit.app/)**
+👉 **[Open NeuroScope Live](https://neuroscope-01.streamlit.app/)**
 
 > Explore the deployed Streamlit application without installing anything locally.
 
