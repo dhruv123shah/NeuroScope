@@ -1,7 +1,7 @@
 # ⚡ NeuroScope — Project One-Pager
 
 > The 60-second version for reviewers, recruiters, and hiring managers.
-> Details: [Playbook](PLAYBOOK.md) · [Model Card](MODEL_CARD.md) · [ADRs](ARCHITECTURE_DECISIONS.md) · [Resume Bullets](RESUME_BULLETS.md)
+> Details: [Playbook](PLAYBOOK.md) · [Model Card](MODEL_CARD.md) · [ADRs](ARCHITECTURE_DECISIONS.md)
 
 ---
 

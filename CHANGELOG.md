@@ -15,7 +15,7 @@
 ### Added
 - UI: churn donut + center KPI and feature correlation heatmap on the Overview page; semi-circular risk gauge on the single-prediction view; algorithm explorer on Segmentation (visualize/export any algorithm, winner pre-selected); sidebar nav pill styling, section-title accent bars, page-head component, hover micro-interactions, `prefers-reduced-motion` support
 - Tests: 4-layer suite (54 tests, 92% coverage) — new `test_charts.py` (100% charts coverage) and `test_app_smoke.py` (AppTest E2E boots every page and clicks train/run)
-- Docs: `docs/PLAYBOOK.md` (developer handbook), `docs/MODEL_CARD.md`, `docs/ARCHITECTURE_DECISIONS.md` (9 ADRs), `docs/ONE_PAGER.md`, `docs/RESUME_BULLETS.md`
+- Docs: `docs/PLAYBOOK.md` (developer handbook), `docs/MODEL_CARD.md`, `docs/ARCHITECTURE_DECISIONS.md` (9 ADRs), `docs/ONE_PAGER.md`
 
 ## 2.0.0 — 2026-09-19
 

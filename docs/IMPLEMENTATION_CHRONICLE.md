@@ -148,7 +148,6 @@ actually tests the branch.
 | `MODEL_CARD.md` | ML reviewers | data provenance, full metrics, calibration, limitations, ethics |
 | `ARCHITECTURE_DECISIONS.md` | senior engineers | 9 ADRs with alternatives considered and rejected |
 | `ONE_PAGER.md` | recruiters / reviewers | 60-second pitch with engineering highlights |
-| `RESUME_BULLETS.md` | the author | Google XYZ / STAR / CAR narratives with reproducible numbers |
 
 **Principle: real numbers only.** Every metric quoted anywhere (0.8045 AUC, 92.3%
 coverage, silhouettes, SHAP rankings) was computed by running the code, and the
