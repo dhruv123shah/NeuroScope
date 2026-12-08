@@ -204,7 +204,7 @@ lint → format → tests → coverage gate (70% floor, currently 92%).
 | **Frontend** | Streamlit 1.55, custom glassmorphism design tokens, `st.navigation` |
 | **ML** | scikit-learn (LogReg, Random Forest, Gradient Boosting, Extra Trees, K-Means, DBSCAN, Agglomerative, PCA) |
 | **Explainability** | SHAP (TreeExplainer / LinearExplainer) with version-tolerant normalization + fallbacks |
-| **GenAI** | Groq SDK · `llama-3.3-70b-versatile` · streaming generators · offline mock mode |
+| **GenAI** | Groq SDK · `openai/gpt-oss-120b` · streaming generators · offline mock mode |
 | **Visualization** | Plotly Graph Objects — ROC, radar, 3D scatter, donut, gauge, heatmap |
 | **Data** | pandas · NumPy · seeded synthetic generator · CSV validation |
 | **Quality** | pytest + pytest-cov + Streamlit AppTest · ruff · GitHub Actions matrix · Docker |

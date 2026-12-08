@@ -240,7 +240,7 @@ into a structured prompt requesting: persona name, value tier, risk factors *wit
 actual data values*, 3 actionable recommendations, A/B experiment ideas. The prompt
 insists on grounding in the provided numbers — the LLM narrates, it doesn't invent.
 
-**Model:** `llama-3.3-70b-versatile` via Groq (LPU inference; sub-second first tokens).
+**Model:** `openai/gpt-oss-120b` via Groq (LPU inference; fast first tokens). Override with the `GROQ_MODEL` environment variable.
 
 ---
 

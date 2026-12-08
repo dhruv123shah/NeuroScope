@@ -8,7 +8,10 @@ from collections.abc import Generator
 import pandas as pd
 import streamlit as st
 
-_MODEL_ID = "llama-3.3-70b-versatile"
+# Groq retired llama-3.3-70b-versatile in August 2026; gpt-oss-120b is its recommended replacement.
+_MODEL_ID = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
+# gpt-oss models reason before answering; "low" keeps responses fast and leaves room for the answer.
+_EXTRA_BODY = {"reasoning_effort": "low"} if _MODEL_ID.startswith("openai/gpt-oss") else None
 _MOCK_FOOTER = "\n\n---\n*⚠️ Sample output — add your Groq API key to generate live AI insights.*"
 
 
@@ -109,7 +112,8 @@ def stream_segment_insights(
             ],
             stream=True,
             temperature=0.65,
-            max_tokens=2000,
+            max_tokens=4000,
+            extra_body=_EXTRA_BODY,
         )
         for chunk in stream:
             content = chunk.choices[0].delta.content
@@ -179,7 +183,8 @@ def stream_churn_insights(
             ],
             stream=True,
             temperature=0.6,
-            max_tokens=2000,
+            max_tokens=4000,
+            extra_body=_EXTRA_BODY,
         )
         for chunk in stream:
             content = chunk.choices[0].delta.content
