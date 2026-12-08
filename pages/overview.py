@@ -16,7 +16,7 @@ st.markdown(
         <span class="tech-badge">🐍 Python 3.12</span>
         <span class="tech-badge">🔴 Streamlit</span>
         <span class="tech-badge">🤖 scikit-learn</span>
-        <span class="tech-badge">⚡ Groq LLaMA-3.3</span>
+        <span class="tech-badge">⚡ Groq GPT-OSS</span>
         <span class="tech-badge">📊 Plotly</span>
         <span class="tech-badge">🔍 SHAP</span>
         <span class="tech-badge">🐳 Docker</span>
@@ -87,7 +87,7 @@ cards = [
     (
         "🤖",
         "AI Insights (Groq)",
-        "LLaMA-3.3-70B generates business personas, churn risk narratives, "
+        "GPT-OSS 120B generates business personas, churn risk narratives, "
         "retention strategies, and A/B experiment ideas — streamed live.",
     ),
     (

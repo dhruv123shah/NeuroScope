@@ -24,7 +24,7 @@
   coverage from **55% to 92%** (54 tests) including **AppTest end-to-end UI tests** —
   catching 2 integration bugs unit tests missed.
 
-- Designed a **streaming LLM insight layer** (Groq LLaMA-3.3-70B) that converts cluster
+- Designed a **streaming LLM insight layer** (Groq GPT-OSS 120B) that converts cluster
   centroids and SHAP attributions into grounded executive playbooks, with an offline
   mock fallback so the product **degrades gracefully with zero API dependency**.
 
@@ -56,7 +56,7 @@
     Gradient Boosting, Extra Trees) with stratified evaluation and AUC-based selection.
   - Solved SHAP version fragmentation by writing a normalizer handling 3 explainer
     output layouts, with `feature_importances_`/`coef_` fallbacks — the UI never crashes.
-  - Wired Groq LLaMA-3.3-70B as a *streaming generator* that narrates actual cluster
+  - Wired Groq GPT-OSS 120B as a *streaming generator* that narrates actual cluster
     centroids and SHAP values into retention playbooks, with a labeled offline mock mode.
   - Built a 4-layer test suite (data unit → ML unit → chart unit → AppTest E2E that
     literally clicks the buttons) enforced by GitHub Actions across Python 3.10–3.12.

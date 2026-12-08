@@ -22,7 +22,7 @@ the engineering rigor of a production ML service.
 | 🔮 **Churn prediction** | 4 competing classifiers (LogReg, Random Forest, GBM, Extra Trees) on identical stratified splits; **0.80 AUC-ROC** |
 | 🔍 **Explainability** | Global SHAP rankings + per-prediction waterfalls — every score shows its *why* |
 | 🧩 **Segmentation** | K-Means, DBSCAN, Hierarchical compete on silhouette; 3D PCA scatter, persona cards, CSV export |
-| 🤖 **AI executive copilot** | Groq LLaMA-3.3-70B streams grounded retention playbooks from real centroids & SHAP values — with offline fallback |
+| 🤖 **AI executive copilot** | Groq GPT-OSS 120B streams grounded retention playbooks from real centroids & SHAP values — with offline fallback |
 | 🧪 **Interactive what-if** | Adjust any customer attribute, get live churn probability + SHAP breakdown |
 | 📥 **Bring your own data** | CSV upload with schema auto-detection and graceful degradation |
 
@@ -47,7 +47,7 @@ the engineering rigor of a production ML service.
 ## Stack
 
 Python 3.10–3.12 · scikit-learn · SHAP · Plotly · pandas · Streamlit · Groq SDK
-(LLaMA-3.3-70B) · pytest + pytest-cov + AppTest · ruff · GitHub Actions · Docker
+(GPT-OSS 120B) · pytest + pytest-cov + AppTest · ruff · GitHub Actions · Docker
 
 ---
 

@@ -25,7 +25,7 @@ segments they can *act on*, and strategies they can *defend*.
   labeled — not a scraped dataset with murky provenance (ADR-006).
 
 **Stack chosen:** Python 3.10–3.12 · scikit-learn · SHAP · Plotly · Streamlit ·
-Groq (LLaMA-3.3-70B) · pytest · ruff · GitHub Actions · Docker.
+Groq (GPT-OSS 120B) · pytest · ruff · GitHub Actions · Docker.
 
 ---
 

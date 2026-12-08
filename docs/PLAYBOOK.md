@@ -15,7 +15,7 @@ data into three deliverables:
 |---|---|---|
 | **Churn risk scores** | 4 competing classifiers + SHAP explainability | `pages/churn_prediction.py` |
 | **Customer segments** | K-Means, DBSCAN, Hierarchical clustering + personas | `pages/segmentation.py` |
-| **Executive narratives** | Groq LLaMA-3.3-70B streaming analysis of ML artifacts | `pages/ai_insights.py` |
+| **Executive narratives** | Groq GPT-OSS 120B streaming analysis of ML artifacts | `pages/ai_insights.py` |
 
 It is a **Streamlit multi-page app** with a modular Python core — the UI is a thin layer
 over importable, testable `src/` modules. The LLM adds narrative on top of ML outputs;
