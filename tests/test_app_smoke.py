@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def _page(path: str) -> str:
     return str(ROOT / path)
 
+
 at_pages = [
     "pages/overview.py",
     "pages/churn_prediction.py",
