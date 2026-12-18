@@ -99,6 +99,7 @@ A few things I'm proud of:
 Run the checks yourself:
 
 ```bash
+pip install -r requirements-dev.txt        # the app plus the test tools
 pytest                                     # all 87 tests
 pytest --cov=src --cov-report=term-missing # with coverage
 ruff check .                               # lint

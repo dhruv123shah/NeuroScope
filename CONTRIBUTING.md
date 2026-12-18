@@ -6,7 +6,7 @@ Thanks for helping improve Predict & Segment.
 
 ```bash
 python -m venv .venv
-pip install -r requirements.txt
+pip install -r requirements-dev.txt   # the app plus the test tools
 pytest -q
 streamlit run app.py
 ```
